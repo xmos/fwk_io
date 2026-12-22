@@ -1,8 +1,8 @@
 IO Framework CHANGED log
 =======================
 
-UNRELEASED
-----------
+3.7.0
+-----
 
   * ADDED: Experimental i2c and i2s support for vx4 platform. 
   * ADDED: Xcommon CMake build support. 
